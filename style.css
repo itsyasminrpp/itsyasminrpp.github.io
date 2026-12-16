@@ -541,6 +541,43 @@ a {
   color: var(--fundo);
 }
 
+.contato-links .contato-whats {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--terracota);
+  border-color: var(--terracota);
+  color: var(--fundo);
+  font-weight: 700;
+}
+
+.contato-links .contato-whats:hover {
+  background: var(--creme);
+  border-color: var(--creme);
+}
+
+.contato-whats svg { width: 20px; height: 20px; }
+
+/* botão flutuante do whatsapp */
+.whats-flutuante {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: var(--terracota);
+  color: var(--fundo);
+  display: grid;
+  place-items: center;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+  z-index: 50;
+  transition: transform 0.2s;
+}
+
+.whats-flutuante:hover { transform: scale(1.08) rotate(-6deg); }
+.whats-flutuante svg { width: 28px; height: 28px; }
+
 /* rodapé */
 .rodape {
   display: flex;
