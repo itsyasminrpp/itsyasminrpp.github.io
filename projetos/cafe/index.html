@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moenda Café · cafeteria de bairro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <p class="aviso">projeto fictício · feito por <a href="../../index.html">yasmin/dev</a></p>
+
+  <header class="menu">
+    <a href="#" class="marca">moenda<span>.</span></a>
+    <nav>
+      <a href="#cardapio">cardápio</a>
+      <a href="#sobre">sobre</a>
+      <a href="#visite">visite</a>
+    </nav>
+    <a href="#visite" class="botao pequeno">pedir agora</a>
+  </header>
+
+  <section class="hero">
+    <div class="hero-texto">
+      <p class="selo">☕ torra própria desde 2019</p>
+      <h1>Café coado<br>com <em>calma</em>.</h1>
+      <p class="hero-sub">Grãos do sul de Minas, torrados toda semana aqui mesmo no bairro. Senta, pede um pão de queijo e fica à vontade.</p>
+      <div class="hero-botoes">
+        <a href="#cardapio" class="botao">ver cardápio</a>
+        <a href="#visite" class="botao vazado">como chegar</a>
+      </div>
+    </div>
+
+    <div class="hero-arte">
+      <div class="circulo"></div>
+      <svg class="xicara" viewBox="0 0 200 200" aria-hidden="true">
+        <path class="vapor" d="M78 52 C70 40 86 32 78 18" />
+        <path class="vapor v2" d="M100 52 C92 40 108 32 100 18" />
+        <path class="vapor v3" d="M122 52 C114 40 130 32 122 18" />
+        <ellipse cx="100" cy="166" rx="74" ry="12" fill="#e9dcc6"/>
+        <path d="M44 70 H156 V112 C156 140 132 160 100 160 C68 160 44 140 44 112 Z" fill="#c8553d"/>
+        <path d="M156 84 C182 84 182 124 154 124" fill="none" stroke="#c8553d" stroke-width="10"/>
+        <ellipse cx="100" cy="70" rx="56" ry="10" fill="#5a3121"/>
+        <path d="M70 100 H130" stroke="#f6ecd9" stroke-width="4" stroke-linecap="round" opacity=".6"/>
+      </svg>
+      <p class="etiqueta">espresso<br><strong>R$ 6</strong></p>
+    </div>
+  </section>
+
+  <section class="faixa">
+    <p>coado ✦ espresso ✦ cappuccino ✦ pão de queijo ✦ bolo de fubá ✦ coado ✦ espresso ✦ cappuccino ✦ pão de queijo ✦ bolo de fubá ✦</p>
+  </section>
+
+  <section class="cardapio" id="cardapio">
+    <h2>O que tem<br>pra hoje</h2>
+    <div class="abas" id="abas">
+      <button class="ativa" data-aba="cafes">cafés</button>
+      <button data-aba="comidas">comidas</button>
+    </div>
+
+    <ul class="lista" data-lista="cafes">
+      <li><span>Coado do dia</span><i></i><strong>R$ 8</strong></li>
+      <li><span>Espresso</span><i></i><strong>R$ 6</strong></li>
+      <li><span>Cappuccino da casa</span><i></i><strong>R$ 12</strong></li>
+      <li><span>Latte de doce de leite</span><i></i><strong>R$ 14</strong></li>
+      <li><span>Café gelado com laranja</span><i></i><strong>R$ 13</strong></li>
+    </ul>
+    <ul class="lista" data-lista="comidas" hidden>
+      <li><span>Pão de queijo (3 un.)</span><i></i><strong>R$ 9</strong></li>
+      <li><span>Bolo de fubá com goiabada</span><i></i><strong>R$ 10</strong></li>
+      <li><span>Misto quente na chapa</span><i></i><strong>R$ 15</strong></li>
+      <li><span>Croissant de amêndoas</span><i></i><strong>R$ 16</strong></li>
+    </ul>
+  </section>
+
+  <section class="sobre" id="sobre">
+    <div class="numero"><strong>4</strong><span>origens de grão</span></div>
+    <div class="numero"><strong>2x</strong><span>torra por semana</span></div>
+    <div class="numero"><strong>+300</strong><span>cafés por dia</span></div>
+  </section>
+
+  <section class="visite" id="visite">
+    <h2>Passa aqui.</h2>
+    <p>Rua das Palmeiras, 120 · centro<br>seg a sáb, das 7h às 19h</p>
+    <a href="#" class="botao">chamar no WhatsApp</a>
+  </section>
+
+  <script>
+    document.getElementById("abas").addEventListener("click", function (e) {
+      if (e.target.tagName !== "BUTTON") return;
+      document.querySelectorAll("#abas button").forEach(function (b) {
+        b.classList.toggle("ativa", b === e.target);
+      });
+      document.querySelectorAll(".lista").forEach(function (l) {
+        l.hidden = l.dataset.lista !== e.target.dataset.aba;
+      });
+    });
+  </script>
+</body>
+</html>

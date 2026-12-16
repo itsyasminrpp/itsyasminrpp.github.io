@@ -1,416 +1,207 @@
-﻿<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>
-      Yasmin Rodrigues | Desenvolvimento de sites
-    </title>
-    <meta name="description" content="Sites com personalidade, clareza e propósito. Conheça o trabalho de Yasmin Rodrigues e converse sobre o seu próximo projeto web.">
-    <meta name="theme-color" content="#141414">
-    <meta property="og:title" content="Yasmin Rodrigues | Desenvolvimento web">
-    <meta property="og:description" content="Seu próximo capítulo começa com um site. Vamos criar o seu?">
-    <meta property="og:type" content="website">
-    <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="css/theme.css">
-    <link rel="stylesheet" href="css/base.css">
-    <link rel="stylesheet" href="css/sections.css">
-    <link rel="stylesheet" href="css/responsive.css">
-  </head>
-  <body>
-    <a class="skip" href="#conteudo">
-      Pular para o conteúdo
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yasmin Rodrigues | Front-end Dev & UI Designer</title>
+  <meta name="description" content="Portfólio da Yasmin Rodrigues, desenvolvedora front-end e web designer. Sites, landing pages e ajustes em sites.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="icon" href="img/logo.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topo">
+    <a href="#inicio" class="marca">
+      <img src="img/logo.png" alt="Símbolo da Yasmin" class="logo">
+      <span class="marca-nome">yasmin<span>/dev</span></span>
     </a>
-    <header class="header wrap">
-      <a class="brand" href="#inicio" aria-label="Yasmin Rodrigues, início">
-        <img src="assets/logo.svg" alt="" width="43" height="43">
-        <span>
-          yasmin
-          <span class="accent">
-            .
-          </span>
-          <small>
-            DESENVOLVEDORA WEB
-          </small>
-        </span>
-      </a>
-      <nav aria-label="Navegação principal">
-        <a href="#sobre">
-          Sobre
-        </a>
-        <a href="#servicos">
-          Serviços
-        </a>
-        <a href="#projetos">
-          Projetos
-        </a>
-      </nav>
-      <a class="header-contact" href="#contato">
-        Vamos conversar
-        <span>
-          ↗
-        </span>
-      </a>
-    </header>
-    <main id="conteudo">
-<section class="hero wrap" id="inicio">
-        <div class="hero-copy">
-          <p class="eyebrow">
-            <span class="dot">
-            </span>
-            DISPONÍVEL PARA NOVOS PROJETOS
-          </p>
-          <p class="intro">
-            Olá, eu sou a Yasmin Rodrigues.
-          </p>
-          <h1>
-            Seu negócio.
-            <br>
-            Sua essência.
-            <br>
-            <em>
-              Seu novo site.
-            </em>
-          </h1>
-          <p class="lead">
-            Crio sites para apresentar seu negócio e facilitar o contato com seus clientes.
-          </p>
-          <div class="actions">
-            <a class="button primary" href="https://wa.me/5518996745887?text=Ol%C3%A1%2C%20Yasmin!%20Quero%20conversar%20sobre%20um%20site." target="_blank" rel="noopener noreferrer">
-              Vamos criar seu site
-              <span>
-                ↗
-              </span>
-            </a>
-            <a class="text-link" href="#projetos">
-              Conheça meu trabalho
-              <span>
-                ↓
-              </span>
-            </a>
+
+    <nav class="menu">
+      <a href="#sobre">sobre</a>
+      <a href="#servicos">serviços</a>
+      <a href="#projetos">projetos</a>
+      <a href="#contato" class="menu-destaque">contato</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="inicio" id="inicio">
+      <span class="tag-fundo" aria-hidden="true">&lt;/&gt;</span>
+
+      <div class="inicio-texto">
+        <p class="ola">&lt;h1&gt; oi, eu sou a</p>
+        <h1 class="nome" data-texto="YASMIN">YASMIN</h1>
+
+        <div class="editor">
+          <div class="editor-barra">
+            <span class="bolinha vermelha"></span>
+            <span class="bolinha amarela"></span>
+            <span class="bolinha verde"></span>
+            <span class="arquivo">yasmin.js</span>
           </div>
+          <pre class="codigo"><code id="codigo-digitando"></code><span class="cursor">|</span></pre>
         </div>
-        <div class="hero-art" aria-hidden="true">
-          <span class="art-top">
-            IDEIA → DESIGN → CÓDIGO
-          </span>
-          <div class="orbit orbit-one">
-          </div>
-          <div class="orbit orbit-two">
-          </div>
-          <div class="monogram">
-            y
-            <span>
-              r
-            </span>
-            <i>
-              ✳
-            </i>
-          </div>
-          <div class="art-note">
-            <span>
-              &lt;/&gt;
-            </span>
-            Feito de código.
-            <br>
-            Com um olhar humano.
-          </div>
-          <span class="art-bottom">
-            CRIATIVIDADE ENCONTRA TECNOLOGIA
-          </span>
+
+        <div class="botoes">
+          <a href="#projetos" class="botao botao-cheio">ver projetos</a>
+          <a href="#contato" class="botao botao-linha">falar comigo</a>
         </div>
-        <div class="hero-bottom">
-          <span>
-            DESENVOLVIMENTO WEB COM INTENÇÃO
-          </span>
-          <a href="#sobre">
-            Explore o portfólio
-            <span>
-              ↓
-            </span>
-          </a>
+      </div>
+
+      <div class="inicio-avatar">
+        <span class="brilho brilho-grande">✦</span>
+        <span class="brilho brilho-pequeno">✦</span>
+        <img src="img/avatar1.webp" alt="Avatar ilustrado da Yasmin na mesa de trabalho com notebook" class="avatar">
+      </div>
+    </section>
+
+    <section class="secao" id="sobre">
+      <p class="secao-numero">01 <span>// sobre</span></p>
+
+      <div class="sobre">
+        <div class="sobre-lado revelar">
+          <h2 class="titulo">Design limpo,<br>código direto ao ponto.</h2>
+          <img src="img/avatar5.webp" alt="Avatar do rosto da Yasmin sorrindo" class="sobre-avatar">
         </div>
-      </section>
-<section class="section wrap about" id="sobre">
-        <div>
-          <p class="eyebrow">
-            01 / SOBRE MIM
-          </p>
-          <h2>
-            Prazer, Yasmin.
-            <br>
-            <span class="muted">
-              Sua parceira na web.
-            </span>
-          </h2>
-        </div>
-        <div class="about-copy">
-          <p>
-            Sou Yasmin Rodrigues. Trabalho na área de tecnologia há 2 anos e estou começando a oferecer serviços de criação de sites.
-          </p>
-          <p>
-            Minha trajetória está ligada à Análise e Desenvolvimento de Sistemas. Aprendo na prática, com apoio de ferramentas de IA.
-          </p>
-        </div>
-      </section>
-<section class="wrap knowledge" aria-labelledby="conhecimentos">
-        <div>
-          <p class="eyebrow">
-            TECNOLOGIA & APRENDIZADO
-          </p>
-          <h2 id="conhecimentos">
-            Tecnologias que estudo.
-          </h2>
-        </div>
-        <div>
-          <p class="knowledge-label">
-            CONHECIMENTOS BÁSICOS
-          </p>
-          <ul class="tech-list">
-            <li>
-              <img src="assets/icons/html5.svg" alt="" width="24" height="24" loading="lazy">
-              <span>HTML</span>
-            </li>
-            <li>
-              <img src="assets/icons/javascript.svg" alt="" width="24" height="24" loading="lazy">
-              <span>JavaScript</span>
-            </li>
-            <li>
-              <img src="assets/icons/typescript.svg" alt="" width="24" height="24" loading="lazy">
-              <span>TypeScript</span>
-            </li>
-            <li>
-              <img src="assets/icons/nodejs.svg" alt="" width="24" height="24" loading="lazy">
-              <span>Node.js</span>
-            </li>
-            <li>
-              <img src="assets/icons/python.svg" alt="" width="24" height="24" loading="lazy">
-              <span>Python</span>
-            </li>
-            <li>
-              <img src="assets/icons/java.svg" alt="" width="24" height="24" loading="lazy">
-              <span>Java</span>
-            </li>
-            <li>
-              <img src="assets/icons/mysql.svg" alt="" width="24" height="24" loading="lazy">
-              <span>MySQL</span>
-            </li>
-            <li>
-              <img src="assets/icons/sqlite.svg" alt="" width="24" height="24" loading="lazy">
-              <span>SQLite</span>
-            </li>
+
+        <div class="sobre-texto revelar">
+          <p>Sou a Yasmin, desenvolvedora front-end e web designer. Estou no último ano de Análise e Desenvolvimento de Sistemas e trabalho com suporte técnico.</p>
+          <p>Crio sites e landing pages simples, bonitos e profissionais, do layout até a página no ar. Gosto de deixar tudo claro para o cliente: durante o projeto, mando vídeos curtos mostrando o andamento, sem precisar marcar reunião.</p>
+
+          <ul class="ferramentas">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>React</li>
+            <li>WordPress</li>
           </ul>
-          <p class="learning">
-            <img src="assets/icons/django.svg" alt="" width="24" height="24" loading="lazy">
-            Django · em aprendizado
-          </p>
         </div>
-      </section>
-<section class="section services" id="servicos">
-        <div class="wrap">
-          <p class="eyebrow">
-            02 / O QUE POSSO CRIAR
-          </p>
-          <div class="section-heading">
-            <h2>
-              Uma presença digital
-              <br>
-              à altura da sua ideia
-              <span class="accent">
-                .
-              </span>
-            </h2>
-            <p>
-              Um site pensado para o seu momento
-              <br>
-              e para o que seu negócio precisa.
-            </p>
-          </div>
-          <div class="service-grid">
-            <article>
-              <span class="service-icon">
-                ↗
-              </span>
-              <span class="number">
-                01
-              </span>
-              <h3>
-                Sites institucionais
-              </h3>
-              <p>
-                Apresente seu negócio, seus serviços e seus diferenciais com uma presença profissional na internet.
-              </p>
-              <div class="service-price">
-                <strong>A partir de R$ 800</strong>
-                <span>Pagamento único</span>
-              </div>
-              <span class="service-bottom">
-                SUA MARCA, BEM APRESENTADA
-              </span>
-            </article>
-            <article>
-              <span class="service-icon">
-                ◎
-              </span>
-              <span class="number">
-                02
-              </span>
-              <h3>
-                Landing pages
-              </h3>
-              <p>
-                Uma página com foco em uma oferta, com informações claras e um caminho direto para entrar em contato.
-              </p>
-              <div class="service-price">
-                <strong>A partir de R$ 500</strong>
-                <span>Pagamento único</span>
-              </div>
-              <span class="service-bottom">
-                FOCO NO SEU OBJETIVO
-              </span>
-            </article>
-            <article>
-              <span class="service-icon">
-                &lt;/&gt;
-              </span>
-              <span class="number">
-                03
-              </span>
-              <h3>
-                Projetos sob medida
-              </h3>
-              <p>
-                Tem uma necessidade específica? Vamos entender sua ideia e avaliar o escopo e a viabilidade antes de definir a proposta.
-              </p>
-              <div class="service-price">
-                <strong>Valor sob consulta</strong>
-              </div>
-              <span class="service-bottom">
-                ESPAÇO PARA A SUA IDEIA
-              </span>
-            </article>
-          </div>
-          <p class="service-pricing-note">
-            O preço final varia conforme o escopo e as integrações, como agendamento e catálogo.
-            O valor é definido na proposta, antes do início do projeto.
-          </p>
-        </div>
-      </section>
-<section class="section wrap" id="projetos">
-        <p class="eyebrow">
-          03 / PROJETO EM DESTAQUE
-        </p>
-        <div class="section-heading">
-          <h2>
-            Da ideia para a tela
-            <span class="accent">
-              .
-            </span>
-          </h2>
-          <a class="text-link" href="https://github.com/itsyasminrpp" target="_blank" rel="noopener noreferrer">
-            Meu GitHub ↗
-          </a>
-        </div>
-        <article class="project">
-          <a class="project-cover" href="https://nitatori-admin.web.app/?v=users-final-20260825" target="_blank" rel="noopener noreferrer" aria-label="Visitar Portal Nitatori, abre em nova aba">
-            <span class="cover-label">
-              PROJETO WEB / NITATORI
-            </span>
-            <div class="project-wordmark">
-              <span>
-                N
-              </span>
-              <h3>
-                Portal
-                <br>
-                Nitatori
-                <span class="accent">
-                  .
-                </span>
-              </h3>
-            </div>
-            <span class="cover-bottom">
-              PORTAL ADMINISTRATIVO
-              <span>
-                ↗
-              </span>
-            </span>
-          </a>
-          <div class="project-description">
-            <span class="pill">
-              Aplicação web
-            </span>
-            <h3>
-              Portal Nitatori
-            </h3>
-            <p>
-              Portal administrativo do Grupo Nitatori. Uma interface de acesso ao ambiente de gestão da equipe.
-            </p>
-            <p class="project-note">
-              O painel é restrito a usuários autorizados. O link abre a página de acesso.
-            </p>
-            <a class="text-link" href="https://nitatori-admin.web.app/?v=users-final-20260825" target="_blank" rel="noopener noreferrer">
-              Visitar projeto
-              <span>
-                ↗
-              </span>
-            </a>
-          </div>
+      </div>
+    </section>
+
+    <section class="secao" id="servicos">
+      <p class="secao-numero">02 <span>// serviços</span></p>
+      <h2 class="titulo revelar">O que eu faço</h2>
+
+      <div class="cartoes">
+        <article class="cartao revelar">
+          <span class="cartao-icone">&lt;/&gt;</span>
+          <h3>Landing pages</h3>
+          <p>Páginas de vendas e de captura focadas em um produto ou serviço, com visual profissional e botão de ação claro.</p>
         </article>
-      </section>
-<section class="contact" id="contato">
-        <div class="wrap">
-          <p class="eyebrow">
-            TEM UMA IDEIA EM MENTE?
-          </p>
-          <h2>
-            Vamos construir
-            <br>
-            seu próximo
-            <em>
-              capítulo?
-            </em>
-            <span>
-              ↗
-            </span>
-          </h2>
-          <div class="contact-bottom">
-            <p>
-              Me conte sobre o seu projeto.
-              <br>
-              Vamos descobrir juntos por onde começar.
-            </p>
-            <a class="button dark" href="https://wa.me/5518996745887?text=Ol%C3%A1%2C%20Yasmin!%20Quero%20conversar%20sobre%20um%20site." target="_blank" rel="noopener noreferrer">
-              Conversar pelo WhatsApp ↗
-            </a>
+
+        <article class="cartao revelar">
+          <span class="cartao-icone">{ }</span>
+          <h3>Sites de uma página</h3>
+          <p>Site institucional completo em uma página só, ideal para pequenos negócios que querem aparecer bem na internet.</p>
+        </article>
+
+        <article class="cartao revelar">
+          <span class="cartao-icone">✦</span>
+          <h3>Ajustes em sites</h3>
+          <p>Troca de textos e fotos, novos botões e links, correções de layout em sites que você já tem.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="secao" id="projetos">
+      <p class="secao-numero">03 <span>// projetos</span></p>
+      <h2 class="titulo revelar">Projetos</h2>
+
+      <div class="projetos">
+        <a href="projetos/pdf-tools/index.html" class="projeto revelar" target="_blank" rel="noopener">
+          <div class="projeto-imagem">
+            <img src="img/pdf-tools.webp" alt="Tela do app PDF Tools">
           </div>
-          <div class="contact-links">
-            <a href="mailto:yasminrpplacidino@gmail.com">
-              yasminrpplacidino@gmail.com ↗
-            </a>
-            <a href="tel:+5518996745887">
-              (18) 99674-5887
-            </a>
+          <div class="projeto-info">
+            <p class="projeto-tipo">app · javascript</p>
+            <h3>PDF Tools ↗</h3>
+            <p>Converte PDF em Word e limpa PDFs (apaga informações escondidas e remove páginas), tudo no navegador, sem enviar o arquivo.</p>
           </div>
-        </div>
-      </section>
-    </main>
-    <footer class="wrap">
-      <a class="footer-name" href="#inicio">
-        Yasmin Rodrigues
-        <span class="accent">
-          .
-        </span>
-      </a>
-      <span>
-        © 2026 · Desenvolvido com intenção.
-      </span>
-      <a href="https://github.com/itsyasminrpp" target="_blank" rel="noopener noreferrer">
-        GitHub ↗
-      </a>
-    </footer>
-  </body>
+        </a>
+        <a href="projetos/agenda/index.html" class="projeto revelar" target="_blank" rel="noopener">
+          <div class="projeto-imagem">
+            <img src="img/agenda.webp" alt="Tela da agenda de tarefas da semana">
+            <span class="selo-ficticio">✦ projeto pessoal</span>
+          </div>
+          <div class="projeto-info">
+            <p class="projeto-tipo">app · javascript</p>
+            <h3>Agenda da semana ↗</h3>
+            <p>Tarefas por dia com etiquetas, filtros e anel de progresso. Tudo fica salvo no navegador, sem precisar de conta.</p>
+          </div>
+        </a>
+        <a href="projetos/cafe/index.html" class="projeto revelar" target="_blank" rel="noopener">
+          <div class="projeto-imagem">
+            <img src="img/cafe.webp" alt="Landing page da cafeteria fictícia Moenda">
+            <span class="selo-ficticio">✦ projeto fictício</span>
+          </div>
+          <div class="projeto-info">
+            <p class="projeto-tipo">web design · landing page · fictício</p>
+            <h3>Moenda Café ↗</h3>
+            <p>Landing page para uma cafeteria fictícia: ilustração em SVG, cardápio com abas e animações leves.</p>
+          </div>
+        </a>
+        <a href="projetos/pomodoro/index.html" class="projeto revelar" target="_blank" rel="noopener">
+          <div class="projeto-imagem">
+            <img src="img/pomodoro.webp" alt="Timer pomodoro com anel de progresso">
+            <span class="selo-ficticio">✦ projeto pessoal</span>
+          </div>
+          <div class="projeto-info">
+            <p class="projeto-tipo">app · javascript</p>
+            <h3>Timer Pomodoro ↗</h3>
+            <p>Timer de foco com pausas curtas e longas, anel animado, aviso sonoro e contagem de ciclos.</p>
+          </div>
+        </a>
+        <a href="img/banner-linkedin.webp" class="projeto revelar" target="_blank" rel="noopener">
+          <div class="projeto-imagem">
+            <img src="img/banner-linkedin.webp" alt="Banner do LinkedIn da Yasmin" class="imagem-inteira">
+          </div>
+          <div class="projeto-info">
+            <p class="projeto-tipo">design</p>
+            <h3>Banner para LinkedIn ↗</h3>
+            <p>Identidade visual com tema de editor de código: tipografia retrô, paleta escura com terracota e avatar ilustrado.</p>
+          </div>
+        </a>
+        <a href="https://github.com/itsyasminrpp" class="projeto revelar" target="_blank" rel="noopener">
+          <div class="projeto-imagem">
+            <img src="img/logo.png" alt="Símbolo da Yasmin" class="imagem-logo">
+          </div>
+          <div class="projeto-info">
+            <p class="projeto-tipo">front-end</p>
+            <h3>Este portfólio + símbolo ↗</h3>
+            <p>Feito do zero com HTML, CSS e JavaScript puro, com símbolo próprio e animações de digitação e de rolagem.</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="secao contato" id="contato">
+      <p class="secao-numero">04 <span>// contato</span></p>
+
+      <img src="img/avatar1.webp" alt="Avatar da Yasmin com balão de código" class="contato-avatar revelar">
+
+      <h2 class="contato-titulo revelar">Vamos tirar<br>sua ideia do papel?</h2>
+      <p class="contato-texto revelar">Me chama em uma das redes abaixo e me conta o que você precisa.</p>
+
+      <div class="contato-links revelar">
+        <a href="https://www.linkedin.com/in/yasmin-rodrigues-502770411" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://github.com/itsyasminrpp" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="rodape">
+    <p class="rodape-marca"><img src="img/logo.png" alt="" class="logo-pequeno"> feito por Yasmin Rodrigues · <span id="ano"></span></p>
+    <a href="#inicio">voltar ao topo ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
 </html>
-
-
-

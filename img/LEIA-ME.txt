@@ -1,0 +1,11 @@
+Imagens usadas pelo site:
+
+logo.svg              -> seu símbolo (também é o ícone da aba)
+avatar2.webp          -> avatar do início
+avatar3.webp          -> avatar da seção "sobre"
+avatar1.webp          -> avatar do contato
+banner-linkedin.webp  -> card do banner em "projetos"
+
+Os arquivos .webp são versões recortadas (sem fundo branco) e mais leves
+dos seus avatar1.png, avatar2.png, avatar3.png e banner2.0.png.
+Os .png originais podem ficar aqui, o site não usa eles.

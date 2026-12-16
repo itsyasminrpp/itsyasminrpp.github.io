@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>foco · timer pomodoro</title>
+  <link rel="icon" href="../../img/logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="timer">
+    <nav class="modos" id="modos">
+      <button data-minutos="25" data-nome="foco" class="ativo">foco</button>
+      <button data-minutos="5" data-nome="pausa">pausa curta</button>
+      <button data-minutos="15" data-nome="pausa longa">pausa longa</button>
+    </nav>
+
+    <div class="relogio">
+      <svg viewBox="0 0 220 220" class="anel">
+        <circle cx="110" cy="110" r="100" class="anel-fundo"></circle>
+        <circle cx="110" cy="110" r="100" class="anel-cheio" id="anel"></circle>
+      </svg>
+      <div class="relogio-texto">
+        <p class="modo-nome" id="modo-nome">foco</p>
+        <p class="tempo" id="tempo">25:00</p>
+      </div>
+    </div>
+
+    <div class="controles">
+      <button class="principal" id="iniciar">começar</button>
+      <button class="secundario" id="zerar" title="recomeçar">↺</button>
+    </div>
+
+    <div class="ciclos">
+      <p>ciclos de hoje</p>
+      <div class="bolinhas" id="bolinhas"></div>
+    </div>
+
+    <p class="rodape">feito por <a href="../../index.html">yasmin/dev</a></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

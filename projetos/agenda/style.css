@@ -1,0 +1,239 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --fundo: #16161d;
+  --fundo-claro: #1d1d26;
+  --linha: #2a2a35;
+  --creme: #fff8e7;
+  --cinza: #9a968c;
+  --terracota: #e8875f;
+  --trabalho: #e8875f;
+  --faculdade: #8fb3e8;
+  --pessoal: #9fd18b;
+}
+
+body {
+  background: var(--fundo);
+  color: var(--creme);
+  font-family: "DM Sans", sans-serif;
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 48px 24px;
+}
+
+.topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 32px;
+}
+
+.data {
+  font-family: "Space Mono", monospace;
+  color: var(--terracota);
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+h1 {
+  font-family: "Anton", sans-serif;
+  font-weight: 400;
+  font-size: 72px;
+  line-height: 1;
+}
+
+.progresso {
+  position: relative;
+  width: 84px;
+  height: 84px;
+}
+
+.anel { width: 100%; height: 100%; transform: rotate(-90deg); }
+
+.anel circle { fill: none; stroke-width: 3.2; }
+.anel-fundo { stroke: var(--linha); }
+.anel-cheio {
+  stroke: var(--terracota);
+  stroke-linecap: round;
+  stroke-dasharray: 100;
+  stroke-dashoffset: 100;
+  transition: stroke-dashoffset 0.5s ease;
+}
+
+.progresso span {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-family: "Space Mono", monospace;
+  font-weight: 700;
+  font-size: 15px;
+}
+
+/* formulário */
+.nova {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.nova input,
+.nova select {
+  background: var(--fundo-claro);
+  border: 1px solid var(--linha);
+  color: var(--creme);
+  border-radius: 12px;
+  padding: 14px 16px;
+  font-family: inherit;
+  font-size: 15px;
+  outline: none;
+}
+
+.nova input { flex: 1; }
+.nova input:focus,
+.nova select:focus { border-color: var(--terracota); }
+
+.nova button {
+  background: var(--terracota);
+  color: var(--fundo);
+  border: 0;
+  border-radius: 12px;
+  padding: 0 22px;
+  font-family: "Space Mono", monospace;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.nova button:hover { transform: translateY(-2px); }
+
+/* filtros */
+.filtros {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 28px;
+}
+
+.filtros button {
+  background: transparent;
+  border: 1px solid var(--linha);
+  color: var(--cinza);
+  border-radius: 999px;
+  padding: 7px 16px;
+  font-family: "Space Mono", monospace;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.filtros button.ativo {
+  background: var(--creme);
+  color: var(--fundo);
+  border-color: var(--creme);
+}
+
+/* semana */
+.semana {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 14px;
+}
+
+.dia {
+  background: var(--fundo-claro);
+  border: 1px solid var(--linha);
+  border-radius: 18px;
+  padding: 18px 14px;
+  min-height: 300px;
+}
+
+.dia.hoje { border-color: var(--terracota); }
+
+.dia-nome {
+  font-family: "Space Mono", monospace;
+  font-size: 13px;
+  color: var(--cinza);
+  margin-bottom: 14px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.dia.hoje .dia-nome { color: var(--terracota); }
+
+.tarefa {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  background: var(--fundo);
+  border-radius: 12px;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-left: 3px solid var(--cor);
+  animation: entrar 0.3s ease;
+}
+
+@keyframes entrar {
+  from { opacity: 0; transform: translateY(6px); }
+}
+
+.tarefa input {
+  accent-color: var(--terracota);
+  margin-top: 3px;
+  cursor: pointer;
+}
+
+.tarefa-texto { flex: 1; font-size: 14px; line-height: 1.4; }
+
+.tarefa-tag {
+  display: block;
+  font-family: "Space Mono", monospace;
+  font-size: 11px;
+  color: var(--cor);
+  margin-top: 4px;
+}
+
+.tarefa.feita .tarefa-texto > span:first-child {
+  text-decoration: line-through;
+  color: var(--cinza);
+}
+
+.tarefa .apagar {
+  background: none;
+  border: 0;
+  color: var(--cinza);
+  cursor: pointer;
+  font-size: 16px;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.tarefa:hover .apagar { opacity: 1; }
+.tarefa .apagar:hover { color: var(--terracota); }
+
+.vazio {
+  color: #55535a;
+  font-family: "Space Mono", monospace;
+  font-size: 12px;
+  text-align: center;
+  margin-top: 40px;
+}
+
+.rodape {
+  margin-top: 40px;
+  text-align: center;
+  color: var(--cinza);
+  font-size: 13px;
+}
+
+.rodape a { color: var(--terracota); }
+
+@media (max-width: 900px) {
+  .semana { grid-template-columns: 1fr; }
+  .dia { min-height: auto; }
+  .nova { flex-wrap: wrap; }
+  .nova input { flex-basis: 100%; }
+  h1 { font-size: 56px; }
+}

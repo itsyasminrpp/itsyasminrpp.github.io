@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PDF Tools | Yasmin Rodrigues</title>
+  <link rel="icon" href="img/logo.png" type="image/png">
+
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topo">
+    <a href="#" class="marca">
+      <img src="img/logo.png" alt="Símbolo da Yasmin" class="logo">
+      <span class="marca-nome">pdf<span>/tools</span></span>
+    </a>
+    <p class="selo">🔒 seus arquivos não saem do seu computador</p>
+  </header>
+
+  <main class="app">
+
+    <section class="cabecalho">
+      <h1 class="titulo" data-texto="PDF TOOLS">PDF TOOLS</h1>
+      <p class="subtitulo">Converta PDF em Word para editar ou deixe seu PDF limpo, direto no navegador.</p>
+    </section>
+
+    <nav class="abas">
+      <button class="aba ativa" data-aba="word">PDF → Word</button>
+      <button class="aba" data-aba="limpar">Limpar PDF</button>
+    </nav>
+
+    <!-- ===== PDF para Word ===== -->
+    <section class="painel ativo" id="painel-word">
+      <!-- só aparece no programa (.exe) -->
+      <div class="modo-fiel" id="modo-fiel" hidden>
+        <div>
+          <p class="modo-titulo">✦ Igual ao PDF</p>
+          <p class="modo-texto">Usa o Microsoft Word do seu computador para manter fontes, tabelas, colunas e imagens.</p>
+        </div>
+        <button class="botao botao-cheio" id="converter-fiel">escolher PDF e converter</button>
+      </div>
+      <p class="modo-status" id="status-fiel" hidden></p>
+      <p class="ou" id="ou-texto" hidden>ou converta só o texto:</p>
+
+      <label class="area-arquivo" id="area-word">
+        <input type="file" accept="application/pdf" id="arquivo-word" hidden>
+        <span class="area-icone">&lt;/&gt;</span>
+        <strong>Arraste um PDF aqui</strong>
+        <span>ou clique para escolher</span>
+      </label>
+
+      <div class="resultado" id="resultado-word" hidden>
+        <div class="resultado-topo">
+          <div>
+            <p class="arquivo-nome" id="nome-word"></p>
+            <p class="arquivo-info" id="info-word"></p>
+          </div>
+          <div class="acoes">
+            <button class="botao botao-linha" id="trocar-word">trocar arquivo</button>
+            <button class="botao botao-cheio" id="baixar-word">baixar .docx</button>
+          </div>
+        </div>
+
+        <p class="aviso">O Word sai só com o texto, em parágrafos. Tabelas, colunas e imagens não são copiadas.</p>
+
+        <div class="previa">
+          <div class="previa-barra">
+            <span class="bolinha vermelha"></span>
+            <span class="bolinha amarela"></span>
+            <span class="bolinha verde"></span>
+            <span class="previa-titulo">prévia do texto</span>
+          </div>
+          <div class="previa-texto" id="previa-word"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Limpar PDF ===== -->
+    <section class="painel" id="painel-limpar">
+      <label class="area-arquivo" id="area-limpar">
+        <input type="file" accept="application/pdf" id="arquivo-limpar" hidden>
+        <span class="area-icone">✦</span>
+        <strong>Arraste um PDF aqui</strong>
+        <span>ou clique para escolher</span>
+      </label>
+
+      <div class="resultado" id="resultado-limpar" hidden>
+        <div class="resultado-topo">
+          <div>
+            <p class="arquivo-nome" id="nome-limpar"></p>
+            <p class="arquivo-info" id="info-limpar"></p>
+          </div>
+          <div class="acoes">
+            <button class="botao botao-linha" id="trocar-limpar">trocar arquivo</button>
+            <button class="botao botao-cheio" id="baixar-limpar">baixar PDF limpo</button>
+          </div>
+        </div>
+
+        <div class="opcoes">
+          <label class="opcao">
+            <input type="checkbox" id="tirar-metadados" checked>
+            <span>Apagar informações escondidas (autor, programa, datas, título)</span>
+          </label>
+          <div class="metadados" id="metadados"></div>
+        </div>
+
+        <p class="dica">Clique nas páginas que você quer <strong>remover</strong>.</p>
+        <div class="paginas" id="paginas"></div>
+      </div>
+    </section>
+
+    <p class="carregando" id="carregando" hidden>lendo o PDF...</p>
+    <p class="erro" id="erro" hidden></p>
+
+  </main>
+
+  <footer class="rodape">
+    <p>feito por <a href="https://github.com/itsyasminrpp" target="_blank" rel="noopener">Yasmin Rodrigues</a> com HTML, CSS e JavaScript</p>
+  </footer>
+
+  <script src="vendor/pdf.min.js"></script>
+  <script src="vendor/pdf.worker.min.js"></script>
+  <script src="vendor/pdf-lib.min.js"></script>
+  <script src="vendor/docx.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

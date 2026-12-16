@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>agenda · tarefas da semana</title>
+  <link rel="icon" href="../../img/logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topo">
+      <div>
+        <p class="data" id="hoje">hoje</p>
+        <h1>Agenda</h1>
+      </div>
+      <div class="progresso">
+        <svg viewBox="0 0 36 36" class="anel">
+          <circle cx="18" cy="18" r="15.9" class="anel-fundo"></circle>
+          <circle cx="18" cy="18" r="15.9" class="anel-cheio" id="anel"></circle>
+        </svg>
+        <span id="porcentagem">0%</span>
+      </div>
+    </header>
+
+    <form class="nova" id="form">
+      <input type="text" id="texto" placeholder="o que você precisa fazer?" maxlength="80" required>
+      <select id="tag">
+        <option value="trabalho">trabalho</option>
+        <option value="faculdade">faculdade</option>
+        <option value="pessoal">pessoal</option>
+      </select>
+      <select id="dia"></select>
+      <button type="submit">+ adicionar</button>
+    </form>
+
+    <nav class="filtros" id="filtros">
+      <button data-filtro="todas" class="ativo">todas</button>
+      <button data-filtro="trabalho">trabalho</button>
+      <button data-filtro="faculdade">faculdade</button>
+      <button data-filtro="pessoal">pessoal</button>
+    </nav>
+
+    <section class="semana" id="semana"></section>
+
+    <p class="rodape">feito por <a href="../../index.html">yasmin/dev</a> · suas tarefas ficam salvas só neste navegador</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
